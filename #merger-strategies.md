@@ -1,3 +1,4 @@
+justthisguy — 04/10/2021
 So, I’m toying with liquidating my TRCH and putting that capital in MMATF. My thinking is that my faith in the merged company is higher than my confidence in a significant dividend, thus better served with more shares there via the mmatf multiple. Thoughts? Argue me out of this, if you can. I’m all ears.
 Mo — 04/10/2021
 What's your split between the two
